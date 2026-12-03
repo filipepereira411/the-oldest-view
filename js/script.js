@@ -57,7 +57,15 @@
 
   (function gigante() {
     var el = document.getElementById("gigante");
-    if (!el || reduzir.matches) return;
+    if (!el) return;
+
+    if (reduzir.matches) {
+      // sem movimento: retirar a animação SMIL das bandeiras
+      Array.prototype.forEach.call(el.querySelectorAll("animate"), function (a) {
+        a.parentNode.removeChild(a);
+      });
+      return;
+    }
 
     var pedido = false;
 

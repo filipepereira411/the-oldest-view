@@ -39,7 +39,7 @@
     <h1 id="titulo" class="glitch" data-texto="THE OLDEST VIEW">THE OLDEST VIEW</h1>
     <p class="lead">
       Um centro comercial demolido em 2023. Uma escada de betão que desce para o nada.
-      E um gigante de papel machê que continua a rolar por corredores que já não existem no mapa.
+      E um boneco gigante sobre rodas que continua a rolar por corredores que já não existem no mapa.
     </p>
     <p class="meta">
       Valley View Center · aberto em 1973 · fechado em 2022 · demolido entre março e maio de 2023
@@ -165,16 +165,125 @@
     <h2 id="h-gig" class="revelar"><span>04</span> O Gigante</h2>
     <div class="gigante-layout">
       <figure class="revelar">
-        <div class="gigante" id="gigante" aria-hidden="true">
-          <div class="cabeca"></div>
-          <div class="corpo"></div>
-          <div class="sombra"></div>
+        <div class="gigante" id="gigante">
+          <svg viewBox="0 0 240 400" role="img" aria-labelledby="gig-titulo gig-desc" focusable="false">
+            <title id="gig-titulo">O Rolling Giant</title>
+            <desc id="gig-desc">Boneco gigante de barba e cabelo pretos, cara acastanhada e lábios vermelhos, sobre um carrinho de quatro rodas coberto por uma túnica roxa. Os braços, erguidos, são sustentados por duas varas pretas e terminam em mãos feitas de flores. Atrás, duas bandeiras vermelhas em mastros brancos.</desc>
+
+            <defs>
+              <linearGradient id="g-pele" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#d3a877"/>
+                <stop offset="1" stop-color="#a97c4f"/>
+              </linearGradient>
+              <linearGradient id="g-tunica" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#4a3560"/>
+                <stop offset="1" stop-color="#2a1c38"/>
+              </linearGradient>
+              <radialGradient id="g-luz" cx="50%" cy="0%" r="70%">
+                <stop offset="0" stop-color="rgba(159,232,255,.30)"/>
+                <stop offset="1" stop-color="rgba(159,232,255,0)"/>
+              </radialGradient>
+            </defs>
+
+            <!-- luz do teto -->
+            <ellipse cx="120" cy="26" rx="96" ry="46" fill="url(#g-luz)"/>
+
+            <!-- sombra no chão -->
+            <ellipse cx="120" cy="366" rx="78" ry="12" fill="rgba(0,0,0,.65)"/>
+
+            <!-- bandeiras da traseira -->
+            <g class="bandeiras">
+              <line x1="168" y1="300" x2="168" y2="176" stroke="#e9e6df" stroke-width="2.5" opacity=".75"/>
+              <path d="M168 178 l26 8 -26 10 z" fill="#c62f22">
+                <animate attributeName="d"
+                  values="M168 178 l26 8 -26 10 z;M168 178 l30 4 -30 14 z;M168 178 l26 8 -26 10 z"
+                  dur="3.4s" repeatCount="indefinite"/>
+              </path>
+              <line x1="193" y1="300" x2="193" y2="196" stroke="#e9e6df" stroke-width="2" opacity=".5"/>
+              <path d="M193 198 l20 7 -20 8 z" fill="#a8271d" opacity=".8"/>
+            </g>
+
+            <!-- varas dos braços -->
+            <g stroke="#141210" stroke-width="4" stroke-linecap="round">
+              <line x1="101" y1="232" x2="44" y2="150"/>
+              <line x1="139" y1="232" x2="196" y2="150"/>
+            </g>
+
+            <!-- mãos de flores -->
+            <g>
+              <circle cx="42" cy="146" r="6" fill="#cfd9b5"/>
+              <circle cx="52" cy="138" r="5" fill="#e3c98a"/>
+              <circle cx="34" cy="136" r="5" fill="#d59a9a"/>
+              <circle cx="46" cy="128" r="4.5" fill="#b9c9a0"/>
+              <circle cx="198" cy="146" r="6" fill="#cfd9b5"/>
+              <circle cx="188" cy="138" r="5" fill="#e3c98a"/>
+              <circle cx="206" cy="136" r="5" fill="#d59a9a"/>
+              <circle cx="194" cy="128" r="4.5" fill="#b9c9a0"/>
+            </g>
+
+            <!-- carrinho -->
+            <g>
+              <rect x="66" y="300" width="108" height="40" rx="4" fill="#1b1815" stroke="#0b0a09"/>
+              <g fill="#2b2620" stroke="#0b0a09" stroke-width="1.5">
+                <circle cx="82" cy="344" r="9"/>
+                <circle cx="106" cy="344" r="9"/>
+                <circle cx="134" cy="344" r="9"/>
+                <circle cx="158" cy="344" r="9"/>
+              </g>
+              <g fill="#6b6257">
+                <circle cx="82" cy="344" r="2.4"/>
+                <circle cx="106" cy="344" r="2.4"/>
+                <circle cx="134" cy="344" r="2.4"/>
+                <circle cx="158" cy="344" r="2.4"/>
+              </g>
+            </g>
+
+            <!-- túnica roxa por cima do carrinho -->
+            <path d="M62 322 Q64 268 78 252 Q120 238 162 252 Q176 268 178 322 Z"
+                  fill="url(#g-tunica)" stroke="#1a1226" stroke-width="1"/>
+            <path d="M78 252 Q120 238 162 252" fill="none" stroke="#6b4d86" stroke-width="2" opacity=".55"/>
+
+            <!-- camisa preta -->
+            <path d="M91 246 Q120 232 149 246 L152 292 Q120 302 88 292 Z" fill="#121212"/>
+            <path d="M120 240 l0 56" stroke="#2c2c2c" stroke-width="1.5"/>
+
+            <!-- cabelo longo -->
+            <path d="M76 110 Q72 46 120 40 Q168 46 164 110 L168 214 Q150 208 144 190 L146 120
+                     Q120 132 94 120 L96 190 Q90 208 72 214 Z" fill="#0e0d0c"/>
+
+            <!-- cabeça -->
+            <ellipse cx="120" cy="112" rx="38" ry="44" fill="url(#g-pele)" stroke="#6d4b2b" stroke-width="1.2"/>
+
+            <!-- sobrancelhas -->
+            <path d="M96 92 q12 -7 24 -2" fill="none" stroke="#141210" stroke-width="5" stroke-linecap="round"/>
+            <path d="M120 90 q12 -5 24 2" fill="none" stroke="#141210" stroke-width="5" stroke-linecap="round"/>
+
+            <!-- olhos: escuros com pupila branca -->
+            <ellipse cx="106" cy="104" rx="7.5" ry="8" fill="#100f0e"/>
+            <ellipse cx="134" cy="104" rx="7.5" ry="8" fill="#100f0e"/>
+            <circle cx="107.5" cy="102" r="2" fill="#f4f1ea"/>
+            <circle cx="135.5" cy="102" r="2" fill="#f4f1ea"/>
+
+            <!-- nariz grande -->
+            <path d="M120 108 q7 12 2 18 q-6 4 -11 -2 q-3 -8 1 -16 z" fill="#b9865a" opacity=".9"/>
+
+            <!-- bigode e lábios vermelhos -->
+            <path d="M102 136 q9 -6 18 -2 q9 -4 18 2 q-9 8 -18 6 q-9 2 -18 -6 z" fill="#100f0e"/>
+            <ellipse cx="120" cy="146" rx="9" ry="4.5" fill="#a8322f"/>
+            <path d="M111 146 q9 4 18 0" fill="none" stroke="#6d1c1a" stroke-width="1.2"/>
+
+            <!-- barba preta -->
+            <path d="M86 124 q-2 34 12 52 q14 20 22 20 q8 0 22 -20 q14 -18 12 -52
+                     q-18 10 -34 10 q-16 0 -34 -10 z" fill="#0e0d0c"/>
+            <path d="M96 176 q10 14 24 16" fill="none" stroke="#2a2724" stroke-width="1.5" opacity=".8"/>
+            <path d="M144 176 q-10 14 -24 16" fill="none" stroke="#2a2724" stroke-width="1.5" opacity=".8"/>
+          </svg>
         </div>
-        <figcaption>Representação gráfica, feita em CSS — não é o boneco real.</figcaption>
+        <figcaption>Ilustração original em SVG, feita a partir de descrições do boneco — não é a imagem da série.</figcaption>
       </figure>
       <div class="revelar">
         <p>
-          O <strong>Rolling Giant</strong> é uma escultura de rua com quase três metros, construída em
+          O <strong>Rolling Giant</strong> é um boneco de rua com cerca de três metros, construído em
           2012 pelo artista <strong>Kevin Obregón</strong> à imagem de <strong>Julien Reverchon</strong>,
           botânico franco-americano que catalogou a flora do Texas no século XIX.
         </p>
@@ -183,6 +292,15 @@
           precisamente essa lentidão que faz o trabalho — dá tempo ao espectador para perceber que a
           distância está a diminuir.
         </p>
+        <ul class="tracos">
+          <li><span>Altura</span> ~3 m dentro do mall · ~5 m no desfile de 2012</li>
+          <li><span>Base</span> carrinho de quatro rodas — não tem pernas</li>
+          <li><span>Vestuário</span> túnica roxa sobre o carrinho, camisa preta</li>
+          <li><span>Braços</span> erguidos e fixos, sustentados por duas varas pretas</li>
+          <li><span>Mãos</span> flores moldadas em forma de dedos</li>
+          <li><span>Rosto</span> pele acastanhada, lábios vermelhos, nariz grande, olhos escuros com pupila branca, barba e cabelo pretos</li>
+          <li><span>Detalhe</span> duas bandeiras vermelhas em mastros brancos na traseira, usadas para o manobrar</li>
+        </ul>
         <p class="nota">
           Curiosidade de bastidores: o cenário foi modelado por colaboradores em secções (praça de
           alimentação, fontes, corredores), com centenas de imagens de referência do edifício verdadeiro.
