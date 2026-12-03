@@ -223,9 +223,12 @@ html.com-js .glitch::after{animation:tremor-b 6.2s infinite steps(1)}
     radial-gradient(70% 50% at 50% 110%, rgba(255,68,51,.16), transparent 70%);
 }
 
-.rolar{
+.acoes{
+  display:flex;align-items:center;gap:1.2rem 1.8rem;flex-wrap:wrap;
   margin-top:2.2rem;
-  align-self:flex-start;
+}
+
+.rolar{
   font:600 .78rem/1 var(--mono);
   letter-spacing:.24em;text-transform:uppercase;
   color:var(--texto-fraco);text-decoration:none;
@@ -236,6 +239,17 @@ html.com-js .glitch::after{animation:tremor-b 6.2s infinite steps(1)}
 .rolar span{color:var(--saida);animation:pisca 2.4s ease-in-out infinite}
 @keyframes pisca{0%,100%{opacity:.35}50%{opacity:1}}
 .rolar:hover{color:var(--texto)}
+
+.ver-serie{
+  font:600 .78rem/1 var(--mono);
+  letter-spacing:.18em;text-transform:uppercase;
+  color:var(--saida);text-decoration:none;
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.55rem .85rem;
+  border:1px solid rgba(255,68,51,.35);
+  border-radius:999px;
+}
+.ver-serie:hover,.ver-serie:focus-visible{background:rgba(255,68,51,.12)}
 
 .vhs{
   position:absolute;left:clamp(1.25rem,6vw,4rem);bottom:1.6rem;
@@ -363,6 +377,30 @@ strong{color:var(--texto)}
   letter-spacing:.1em;
 }
 .episodios p{margin:0 0 1rem;font-size:.92rem;color:#c4bfb7}
+
+.player{margin-top:1.6rem}
+.player-caixa{
+  position:relative;
+  aspect-ratio:16/9;
+  background:#000;
+  border:1px solid var(--linha);
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 24px 60px -40px rgba(0,0,0,.9);
+}
+.player-caixa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player-nota{
+  margin:.8rem 0 0;
+  font-size:.8rem;
+  color:var(--texto-fraco);
+}
+.player-nota a{
+  color:var(--frio);
+  text-decoration:none;
+  border-bottom:1px solid rgba(159,232,255,.3);
+  white-space:nowrap;
+}
+.player-nota a:hover{border-bottom-color:var(--frio)}
 
 /* ---------- gigante ---------- */
 

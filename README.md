@@ -12,6 +12,12 @@ HTML + CSS + JS puros, sem build e sem dependências.
 | `js/script.js` | Lanterna do cursor, revelação ao scroll, rotação do gigante, relógio REC, ambiente Web Audio |
 | `vercel.json` | `cleanUrls` |
 
+## Ligações externas usadas
+
+- Playlist oficial: <https://youtube.com/playlist?list=PLVAh-MgDVqvAwoFF5hJmtRrx86Yw-pdN1> (incorporada com `youtube-nocookie` e `loading="lazy"`)
+- Canal: <https://www.youtube.com/@kanepixels>
+- Wikipédia: <https://en.wikipedia.org/wiki/The_Oldest_View>
+
 ## Local
 
 ```powershell
